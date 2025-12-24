@@ -1,9 +1,7 @@
-{% extends 'base.html' %}
-
-{% block content %}
-    <div class="content">
-        <a href="{{ url_for('room') }}">
-            <button class="host-button" > Enter the room </button>
-        </a>
-    </div>
+{% extends 'base.html' %} {% block content %}
+<div class="content">
+    <a href="{{ url_for('room') }}">
+        <button class="host-button">Enter the room</button>
+    </a>
+</div>
 {% endblock %}
