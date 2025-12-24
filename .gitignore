@@ -3,3 +3,13 @@
 *.wav
 *.json
 *.txt
+*.log
+*.tmp
+*.bak
+*.swp
+*.sqlite
+.venv/
+.DS_Store
+node_modules/
+dist/
+build/
